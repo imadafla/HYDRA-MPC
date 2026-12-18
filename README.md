@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="logo/HYDRA-MPC_logo.png" alt="HYDRA-MPC" width="480">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="logo/HYDRA-MPC_logo_dark.png">
+    <img src="logo/HYDRA-MPC_logo.png" alt="HYDRA-MPC" width="480">
+  </picture>
 </p>
 
 # HYDRA-MPC
